@@ -1,0 +1,5 @@
+{
+  "deployModule#ERC20Token": "0xD98553415f535586CfA273D6cD6710F39ef94A96",
+  "deployModule#PointingContract": "0x3EB2722a15936409E92CEC685a1Ca1a2C00f1a58",
+  "deployModule#PrizeClaimContract": "0x7f7cFBdA241D477a56c89c8107Fc43A3e16d8002"
+}
